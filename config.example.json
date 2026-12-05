@@ -1,0 +1,12 @@
+{
+  "rpc": {
+    "bsc": "https://bsc-dataseed.bnbchain.org",
+    "ethereum": "https://ethereum-rpc.publicnode.com"
+  },
+  "keysDir": "./keys",
+  "stateFile": "./state.json",
+  "alerts": {
+    "floorDropPercent": 5,
+    "minLiquidityUsd": 5000
+  }
+}
