@@ -1,0 +1,7 @@
+keys/
+*.key
+state.json
+*.log
+node_modules/
+__pycache__/
+.env
